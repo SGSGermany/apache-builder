@@ -202,7 +202,7 @@ run_builder() {
     done
 
     OPTIONS+=( --name "$BUILDER_CONTAINER" )
-    OPTIONS+=( --pull "always" )
+    OPTIONS+=( --pull "newer" )
     OPTIONS+=( --rm )
     OPTIONS+=( --log-driver "none" )
     OPTIONS+=( --privileged )
